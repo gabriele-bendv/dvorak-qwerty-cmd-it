@@ -35,7 +35,7 @@ The real apostrophe is on the key where Dvorak has `;` (Qwerty `Z` position). Sh
 
 ## Install on Windows
 
-See 
+See [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/windows/README.md]
 
 ## Related projects
 
