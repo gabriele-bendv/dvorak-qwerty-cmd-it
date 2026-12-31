@@ -37,6 +37,10 @@ The real apostrophe is on the key where Dvorak has `;` (Qwerty `Z` position). Sh
 
 See [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/windows/README.md]
 
+## Install on Mac
+
+See [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/mac/README.md]
+
 ## Related projects
 
 - [adobe-type-tools/keyboard-layouts](https://github.com/adobe-type-tools/keyboard-layouts): script that converts Mac `.keylayout` to `.klc`.
@@ -76,6 +80,10 @@ L'apostrofo vero è sul tasto dove il Dvorak ha `;` (posizione Qwerty `Z`). Con 
 ## Installazione su Windows
 
 Vedi [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/windows/README.md]
+
+## Installazione su Mac
+
+Vedi [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/mac/README.md]
 
 ## Licenza
 
