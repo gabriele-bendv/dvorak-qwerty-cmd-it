@@ -75,26 +75,7 @@ L'apostrofo vero è sul tasto dove il Dvorak ha `;` (posizione Qwerty `Z`). Con 
 
 ## Installazione su Windows
 
-1. Attiva **.NET Framework 3.5** (Win+R → `optionalfeatures`).
-2. Installa **Microsoft Keyboard Layout Creator 1.4** (MSKLC).
-3. In MSKLC: **File → Load Source File** → `windows/DvorakIT.klc`.
-4. **Project → Build DLL and Setup Package**. Ignora gli avvisi, non gli errori.
-5. Esegui `setup.exe` dalla cartella creata da MSKLC.
-6. **Impostazioni → Ora e lingua → Lingua e area geografica →** Italiano **→ Opzioni lingua → Aggiungi una tastiera → Dvorak - Qwerty ⌘ IT**.
-7. **Riavvia Windows.** Senza riavvio può restare in memoria la versione precedente.
-
-### Controllo intelligente delle app
-
-Su Windows 11 **Smart App Control** (Controllo intelligente delle app) può bloccare `setup.exe`, perché MSKLC non lo firma. Secondo la FAQ di Microsoft non esistono eccezioni per singola app: si può solo spegnerlo. La scelta è tua; il file `.klc` è un testo che puoi leggere.
-
-## Limiti noti
-
-- Provato su Windows 11 con MSKLC 1.4. Su Windows 10/11 MSKLC può avere problemi con i tasti morti personalizzati: in tal caso prova [KbdEdit](https://kbdedit.com/), che importa i file `.klc`.
-- La barra di Windows mostra il codice della lingua (es. ITA), non il nome del layout.
-- Su un portatile senza AltGr usa **Ctrl+Alt**.
-- Il tasto accanto alla Z sulle tastiere ISO dà `§` e `±`, come sul Mac.
-- Tastierino numerico: non modificato.
-- Il livello Blocco Maiusc segue la regola standard di Windows.
+Vedi [https://github.com/gabriele-bendv/dvorak-qwerty-cmd-it/blob/main/windows/README.md]
 
 ## Licenza
 
