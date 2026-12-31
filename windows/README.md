@@ -25,6 +25,7 @@ On Windows 11, **Smart App Control** can block `setup.exe` because MSKLC does no
 - Numeric keypad: not touched.
 - The Caps Lock layer follows the standard Windows rule, not every Mac detail.
 
+# 🇮🇹 Italiano
 
 ## Installazione su Windows
 
